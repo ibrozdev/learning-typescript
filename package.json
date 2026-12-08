@@ -1,0 +1,23 @@
+{
+  "name": "typescript-21-days",
+  "version": "1.0.0",
+  "private": true,
+  "description": "21-day TypeScript learning journey",
+  "keywords": [
+    "typescript",
+    "javascript",
+    "learning"
+  ],
+  "license": "MIT",
+  "author": "Eng Ibrahim Hassan Ahmed",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "run:day01": "node dist/lessons/day-01/examples/01-first-program.js"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
