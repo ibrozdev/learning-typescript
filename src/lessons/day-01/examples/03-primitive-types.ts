@@ -58,3 +58,5 @@ console.log("undefined:", typeof undefined);
 console.log("null:", typeof null);
 console.log("bigint:", typeof accountBalance);
 console.log("symbol:", typeof userID);
+
+
