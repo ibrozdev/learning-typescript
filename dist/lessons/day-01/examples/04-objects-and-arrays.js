@@ -31,19 +31,22 @@ const technologies = [
     "TypeScript",
     "Node.js"
 ];
-const scores = [85, 90, 95];
-// 1. Add "React" using push().
+console.log("Original:", technologies);
+// Add React
 technologies.push("React");
-// 2. Remove the last element using pop().
-technologies.pop();
-// 3. Add a new score.
+console.log("After push:", technologies);
+// Remove last element
+const removedTechnology = technologies.pop();
+console.log("Removed:", removedTechnology);
+console.log("After pop:", technologies);
+// Scores
+const scores = [85, 90, 95];
 scores.push(100);
-// 4. Use map() to create a new array containing doubled scores.
 const doubledScores = scores.map(score => score * 2);
-// 5. Use filter() to find scores greater than 85.
 const highScores = scores.filter(score => score > 85);
-// 6. Try adding a string to the scores array.
-// scores.push("ibra");
+console.log("Original scores:", scores);
+console.log("Doubled scores:", doubledScores);
+console.log("High scores:", highScores);
 // =============================
 // Part C — Explain what you learned
 // =============================
