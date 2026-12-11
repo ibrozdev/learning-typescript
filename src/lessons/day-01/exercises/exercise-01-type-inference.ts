@@ -57,4 +57,23 @@ let inferredScore  = 87;
 // explicitScore = "eighty-five"; 
 // inferredScore = "eighty-five"; 
 
+// ========================================
+// Part D — JavaScript Variable Scope
+// ========================================
+
+if (true) {
+    var functionScoped = "I am accessible outside this block";
+    let blockScopedLet = " I am block scoped ";
+    const blockScopedConst  = " I am also block scoped ";
+
+}
+
+console.log(functionScoped); // valid 
+
+// console.log(blockScopedConst); // error 
+
+// console.log(blockScopedLet); // error 
+
+
+
 
