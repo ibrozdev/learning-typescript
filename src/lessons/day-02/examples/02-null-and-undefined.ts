@@ -76,3 +76,15 @@ leanerEmail = undefined; // valid
 console.log("I don't have an email:", leanerEmail);
 
 
+// ========================================
+// Part E — Three Possible States
+// ========================================
+
+let assessmentScore : null | number | undefined = undefined;
+console.log("Initial assessment score:", assessmentScore);
+assessmentScore  = 98;
+console.log("complete assessment score: ", assessmentScore);
+assessmentScore  = null;
+console.log("Assessment score cleared ", assessmentScore);
+assessmentScore = undefined;
+console.log("Assessment score unavailable:", assessmentScore);
