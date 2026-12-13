@@ -45,3 +45,22 @@ console.log("total balance is " , totalBalance);
 // Experiment: Uncomment to observe a TypeScript error.
 
 // const invalidTotal = firstBalance + 200;
+
+// ========================================
+// Part D — Symbol Uniqueness
+// ========================================
+
+const firstSymbol : symbol = Symbol("user");
+const secondSymbol: symbol = Symbol("user");
+
+
+console.log("Are symbols equal:", firstSymbol === secondSymbol);
+
+// Each Symbol() call creates a unique identity.
+
+// Experiment with inferred unique symbol types:
+
+const uniqueSymbolA = Symbol("user");
+const uniqueSymbolB = Symbol("user");
+// Uncomment to observe TS2367:
+// console.log(uniqueSymbolA === uniqueSymbolB);
