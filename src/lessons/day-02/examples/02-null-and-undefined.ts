@@ -88,3 +88,20 @@ assessmentScore  = null;
 console.log("Assessment score cleared ", assessmentScore);
 assessmentScore = undefined;
 console.log("Assessment score unavailable:", assessmentScore);
+
+
+// ========================================
+// Part F — Runtime Type Inspection
+// ========================================
+
+console.log("Phone number:", typeof phoneNumber);
+
+console.log("Selected course:", typeof selectedCourse);
+
+console.log("Learner age:", typeof leanerAge);
+
+console.log("Learner email:", typeof leanerEmail);
+
+console.log("Null:", typeof null);
+
+console.log("Undefined:", typeof undefined);
