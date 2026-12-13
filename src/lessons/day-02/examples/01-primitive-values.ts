@@ -85,3 +85,16 @@ console.log("wrapper Boolean ", typeof wrapperBoolean);
 // Prefer lowercase primitive types:
 // string, number, boolean.
 
+// ========================================
+// Part F — Runtime typeof Experiments
+// ========================================
+
+console.log("String ", typeof leanerName);
+console.log("Number:", typeof age);
+console.log("Boolean:", typeof isLearning);
+console.log("Undefined:", typeof missingValue);
+console.log("Bigint: ", accountBalance);
+console.log("Null:", typeof emptySelection);
+console.log("Symol:", typeof leanerId);
+
+
