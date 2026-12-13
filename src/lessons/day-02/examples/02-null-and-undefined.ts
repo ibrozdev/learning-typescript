@@ -56,3 +56,23 @@ let leanerName :string = "ibrahim";
 //  it cannot receveive  null or undefined 
 
 
+
+// ========================================
+// Part D — Union Types
+// ========================================
+
+// A variable can accept multiple explicitly declared types.
+let leanerAge :  number | null = null;
+leanerAge = 27; // valid
+console.log("leaner age  is : ", leanerAge);
+
+leanerAge = null ; // valid
+console.log( " idon't know my age : ", leanerAge);
+
+let leanerEmail : string | undefined = undefined;
+leanerEmail = "ibraahim3523@gmail.com"; // valid 
+console.log("This is my email: ", leanerEmail);
+leanerEmail = undefined; // valid
+console.log("I don't have an email:", leanerEmail);
+
+
