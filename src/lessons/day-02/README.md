@@ -333,6 +333,7 @@ Total available time: 180 minutes.
 Before completing Day 02, you should be able to answer:
 
 1. What are primitive values in JavaScript?
+    
 2. How many primitive types does JavaScript have?
 3. What is the difference between `number` and `bigint`?
 4. Why does JavaScript use `number` for both integers and decimals?
@@ -379,7 +380,18 @@ Use this section to document:
 
 ### Personal Notes
 
-_Add your notes here._
+    1. Primitive values are immutable, non-object values that are copied by value.
+    2. JavaScript has seven primitive types: `string`, `number`, `boolean`, `undefined`, `null`, `bigint`, and `symbol`.
+    3. `number` represents integers and decimals using JavaScript's numeric representation, while `bigint` represents arbitrarily large integers and uses the `n` suffix.
+    4. JavaScript has a single primitive numeric type, `number`, for both integers and decimals.
+    5. `undefined` means a value is missing or was never assigned, while `null` means no value was intentionally assigned.
+    6. `strictNullChecks` prevents `null` and `undefined` from being assigned to types that do not include them.
+    7. Lowercase `string` is the primitive type. Uppercase `String` is the wrapper object type, so primitive types should be used for variables and parameters.
+    8. A Symbol is a primitive identifier that is guaranteed to be unique.
+    9. Two symbols with the same description are not equal because every call to `Symbol()` creates a distinct symbol value.
+    10. `symbol` represents any symbol value, while `unique symbol` represents a specific symbol constant known to the compiler.
+    11. `typeof null` returns `"object"` because of JavaScript's historical behavior. `null` is still a primitive value.
+    12. `typeof` reports the runtime value, while TypeScript declared types describe the value at compile time. A variable can have a broader declared type than its current runtime value.
 
 ---
 

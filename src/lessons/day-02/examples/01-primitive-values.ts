@@ -46,6 +46,11 @@ console.log("total balance is " , totalBalance);
 
 // const invalidTotal = firstBalance + 200;
 
+// const first: bigint = 100n;
+// const second: number = 200;
+
+// const result = first + second;
+
 // ========================================
 // Part D — Symbol Uniqueness
 // ========================================
