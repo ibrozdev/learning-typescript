@@ -40,5 +40,19 @@ console.log("Selected course:" ,selectedCourse);
 selectedCourse = null;
 console.log("cleared course:", selectedCourse);
 
+// ========================================
+// Part C — Strict Null Checking
+// ========================================
+
+let leanerName :string = "ibrahim";
+
+// These assignments are invalid.
+
+// leanerName = null; // TS2322;
+// leanerName = undefined // TS2322
+
+// why ? 
+//  leaner name is decleared as string .
+//  it cannot receveive  null or undefined 
 
 
