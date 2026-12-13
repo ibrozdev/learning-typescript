@@ -17,3 +17,15 @@ const accountBalance : bigint =  45678906567890n;
 const leanerId : symbol = Symbol("leaner");
 
 
+// ========================================
+// Part B — Number: Integers and Decimals
+// ========================================
+
+const wholeNumber : number = 12;
+const decimalNumber : number = 76.97;
+
+
+console.log("Whole number ", wholeNumber);
+console.log("Dicimal number " , decimalNumber);
+
+
