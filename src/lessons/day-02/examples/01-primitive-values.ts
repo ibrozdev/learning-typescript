@@ -29,3 +29,19 @@ console.log("Whole number ", wholeNumber);
 console.log("Dicimal number " , decimalNumber);
 
 
+// ========================================
+// Part C — BigInt Arithmetic
+// ========================================
+
+const firstBalance : bigint = 100n;
+const secondBalance : bigint = 200n;
+
+const totalBalance : bigint = firstBalance + secondBalance;
+
+console.log("first balance is ", firstBalance);
+console.log("second balance is ", secondBalance);
+console.log("total balance is " , totalBalance);
+
+// Experiment: Uncomment to observe a TypeScript error.
+
+// const invalidTotal = firstBalance + 200;
