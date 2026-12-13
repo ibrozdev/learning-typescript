@@ -22,3 +22,23 @@ console.log("Assigned phone number:", phoneNumber);
 phoneNumber = undefined;
 console.log("Reset phone number: ", phoneNumber);
 
+
+// ========================================
+// Part B — Understanding Null
+// ========================================
+
+// Null represents intentional absence.
+
+let selectedCourse : string |null = null
+console.log("Initial selected course:", selectedCourse);
+// Asign a course 
+
+selectedCourse = "python bootcamp";
+console.log("Selected course:" ,selectedCourse);
+// Clear the selected course.
+
+selectedCourse = null;
+console.log("cleared course:", selectedCourse);
+
+
+
