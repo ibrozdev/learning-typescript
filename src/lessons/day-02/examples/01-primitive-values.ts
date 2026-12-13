@@ -64,3 +64,24 @@ const uniqueSymbolA = Symbol("user");
 const uniqueSymbolB = Symbol("user");
 // Uncomment to observe TS2367:
 // console.log(uniqueSymbolA === uniqueSymbolB);
+
+
+// ========================================
+// Part E — Primitive Types vs Wrapper Objects
+// ========================================
+
+
+const primitiveString : string = "ibra";
+const wrapperString : String = new String("ibra");
+
+const wrapperNumber : Number = new Number(25);
+const wrapperBoolean : Boolean = new Boolean(true);
+
+console.log("Primitive String ", typeof primitiveString);
+console.log("Wrapper String ", typeof wrapperString);
+console.log("wrapper Number", typeof wrapperNumber);
+console.log("wrapper Boolean ", typeof wrapperBoolean);
+
+// Prefer lowercase primitive types:
+// string, number, boolean.
+
