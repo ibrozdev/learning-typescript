@@ -30,6 +30,9 @@ console.log("second balance is ", secondBalance);
 console.log("total balance is ", totalBalance);
 // Experiment: Uncomment to observe a TypeScript error.
 // const invalidTotal = firstBalance + 200;
+// const first: bigint = 100n;
+// const second: number = 200;
+// const result = first + second;
 // ========================================
 // Part D — Symbol Uniqueness
 // ========================================

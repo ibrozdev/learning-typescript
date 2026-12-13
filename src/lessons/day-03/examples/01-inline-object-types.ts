@@ -22,3 +22,23 @@ const leaner : {
     courseName: "TypeScript"
 }
 
+
+// ========================================
+// Part B — Accessing Object Properties
+// ========================================
+
+// Dot notation
+
+console.log("Dot notation");
+
+console.log("Full name :", leaner.fullName);
+console.log("Age: ", leaner.age);
+console.log("Country:", leaner.country);
+
+
+
+// Bracket notation
+console.log("Bracket notation");
+
+console.log("Course:", leaner["courseName"]);
+console.log("Learning status:",leaner["isLearning"]);

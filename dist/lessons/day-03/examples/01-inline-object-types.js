@@ -1,0 +1,28 @@
+/**
+ * Day 03 — Lesson 01
+ * Example 01: Inline Object Types
+ */
+// ========================================
+// Part A — Explicit Object Type Annotation
+// ========================================
+const leaner = {
+    fullName: "eng ibrahim hassan ahmed",
+    age: 27,
+    isLearning: true,
+    country: "somalia",
+    courseName: "TypeScript"
+};
+// ========================================
+// Part B — Accessing Object Properties
+// ========================================
+// Dot notation
+console.log("Dot notation");
+console.log("Full name :", leaner.fullName);
+console.log("Age: ", leaner.age);
+console.log("Country:", leaner.country);
+// Bracket notation
+console.log("Bracket notation");
+console.log("Course:", leaner["courseName"]);
+console.log("Learning status:", leaner["isLearning"]);
+export {};
+//# sourceMappingURL=01-inline-object-types.js.map
