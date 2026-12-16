@@ -10,7 +10,7 @@
 const leaner : {
     fullName : string,
     age : number,
-    isLearning : boolean,
+    isLearning : boolean,   
     country: string,
     courseName : string 
 
@@ -42,3 +42,13 @@ console.log("Bracket notation");
 
 console.log("Course:", leaner["courseName"]);
 console.log("Learning status:",leaner["isLearning"]);
+
+
+// ========================================
+// Part C — Modifying Object Properties
+// ========================================
+leaner.age = 28;
+leaner.fullName = "ibrahim ahmed";
+console.log("update leaner:", leaner);
+
+
