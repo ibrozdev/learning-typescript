@@ -84,3 +84,27 @@ inferredLearner.age = 28;
 // inferredLearner.email = "ibra@gmail.com";
 
 
+// ========================================
+// Part F — Required Properties
+// ========================================
+
+// This object satisfies the expected structure.
+
+const secondLearner : {
+    fName: string,
+    age: number
+}={
+    fName: "ibrahim hassan ",
+    age: 27
+};
+// Experiment: missing required property.
+
+// const incompleteLearner :{
+//     FullName: string,
+//     age: number,
+//     country: string
+// }={
+//     FullName: "ibrahim",
+//     age: 32
+// };
+
