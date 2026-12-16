@@ -52,3 +52,35 @@ leaner.fullName = "ibrahim ahmed";
 console.log("update leaner:", leaner);
 
 
+// ========================================
+// Part D — Type Compatibility Experiments
+// ========================================
+// Valid assignments
+
+leaner.age = 30;
+// Uncomment individually to observe compiler errors.
+
+// leaner.age ="thirty";
+// leaner.country = 252;
+// leaner.isLearning = "yes";
+
+// ========================================
+// Part E — Object Type Inference
+// ========================================
+
+const inferredLearner = {
+    name: "ibrahim hassan ahmed",
+    age: 27,
+    country: "somalia",
+    islearning: true
+};
+
+// TypeScript infers the object's structure.
+
+inferredLearner.age = 28;
+// Uncomment individually to observe compiler errors.
+
+// inferredLearner.age = "twenty-six";
+// inferredLearner.email = "ibra@gmail.com";
+
+
