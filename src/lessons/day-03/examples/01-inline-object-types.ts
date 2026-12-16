@@ -108,3 +108,12 @@ const secondLearner : {
 //     age: 32
 // };
 
+// ========================================
+// Part G — Display Objects
+// ========================================
+
+console.log("Explicitly typed learner:", leaner);
+
+console.log("Inferred learner:", inferredLearner);
+
+console.log("Second learner:", secondLearner);
