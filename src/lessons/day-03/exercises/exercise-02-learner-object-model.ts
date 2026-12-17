@@ -18,3 +18,24 @@ let learner :{
 
 console.log("init learner objec:", learner)
 
+// =========================================
+// Part B — Object type inference
+// =========================================
+
+
+const inferredLearner   ={
+    LearnerId: "2b2",
+    fullName : "ibrahim ",
+    age: 27,
+    isLearning: true,
+    country: "Somali",
+    totalStudyHours: 78,
+    courseName: "TypeScript",
+
+};
+
+
+console.log("LeanerId",learner.learnerId);
+console.log("Leaner name of this object is ", learner.fullName);
+console.log("is he learnig  this man ", learner["fullName"] , learner["isLearning"]);
+console.log("What is total hour of this  course ", learner["courseName"] , "is", learner["totalStudyHours"])
